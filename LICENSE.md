@@ -1,4 +1,4 @@
-
+Experience catch and tame like never before with catch and tame Scripts new, the #1 Script. Includes unlimited stamina and private server access for
 
 
 
